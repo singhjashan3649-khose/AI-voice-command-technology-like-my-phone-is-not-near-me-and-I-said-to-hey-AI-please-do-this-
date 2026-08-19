@@ -1,0 +1,1 @@
+# AI-voice-command-technology-like-my-phone-is-not-near-me-and-I-said-to-hey-AI-please-do-this-
